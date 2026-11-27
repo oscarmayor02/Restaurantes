@@ -31,5 +31,5 @@ app:
   cors: ${CORS_ORIGENES:http://localhost:4200}
   # Si no existe ningún dueño de plataforma, se crea con estos datos al arrancar.
   plataforma-nombre: ${PLATAFORMA_NOMBRE:Oscar}
-  plataforma-correo: ${PLATAFORMA_CORREO:oscarmayor0211@gmail.com}
-  plataforma-clave: ${PLATAFORMA_CLAVE:@Anamilena0211}
+  plataforma-correo: ${PLATAFORMA_CORREO}
+  plataforma-clave: ${PLATAFORMA_CLAVE}
