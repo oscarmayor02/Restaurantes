@@ -1,0 +1,430 @@
+{
+  "categorias": [
+    {
+      "nombre": "Hamburguesas",
+      "productos": [
+        {
+          "nombre": "ATA Clásica",
+          "precio": 26900
+        },
+        {
+          "nombre": "Bomba Bacon",
+          "precio": 26900
+        },
+        {
+          "nombre": "Hamburguesa Chicken",
+          "precio": 25900
+        },
+        {
+          "nombre": "Philadelphia",
+          "precio": 28900
+        },
+        {
+          "nombre": "Smash Burger",
+          "precio": 29900
+        },
+        {
+          "nombre": "Onion Bacon",
+          "precio": 28900
+        },
+        {
+          "nombre": "Big Space",
+          "precio": 32000
+        },
+        {
+          "nombre": "Callejera",
+          "precio": 28900
+        },
+        {
+          "nombre": "Koreana",
+          "precio": 28900
+        },
+        {
+          "nombre": "Mixta Clásica",
+          "precio": 29900
+        },
+        {
+          "nombre": "Burger Sweet Relish",
+          "precio": 32000
+        },
+        {
+          "nombre": "Pulled Pork Burger",
+          "precio": 28900
+        },
+        {
+          "nombre": "ATA Master",
+          "precio": 28000
+        }
+      ],
+      "notas": [
+        "Sin cebolla",
+        "Sin tomate",
+        "Sin pepinillos",
+        "Sin lechuga",
+        "Sin salsas",
+        "Salsas aparte",
+        "Término medio",
+        "Tres cuartos",
+        "Bien asada",
+        "Para llevar"
+      ]
+    },
+    {
+      "nombre": "Entradas",
+      "productos": [
+        {
+          "nombre": "Papas Bacon",
+          "precio": 20000
+        },
+        {
+          "nombre": "Papas Chicken Honey Hot",
+          "precio": 22000
+        },
+        {
+          "nombre": "Papas Bravas",
+          "precio": 22000
+        },
+        {
+          "nombre": "Papas Criollas",
+          "precio": 23000
+        }
+      ]
+    },
+    {
+      "nombre": "Hot dogs",
+      "productos": [
+        {
+          "nombre": "Hot Dog ATA",
+          "precio": 19900
+        },
+        {
+          "nombre": "Callejero",
+          "precio": 22900
+        }
+      ]
+    },
+    {
+      "nombre": "Salchipapas",
+      "productos": [
+        {
+          "nombre": "Salchipapa ATA",
+          "precio": 31900
+        },
+        {
+          "nombre": "Salchipapa Criolla",
+          "precio": 33000
+        },
+        {
+          "nombre": "Salchipapa Especial",
+          "precio": 35000
+        }
+      ]
+    },
+    {
+      "nombre": "Sándwiches",
+      "productos": [
+        {
+          "nombre": "Sándwich de pollo apanado",
+          "precio": 23000
+        },
+        {
+          "nombre": "Sándwich de carne Angus",
+          "precio": 24000
+        },
+        {
+          "nombre": "Sándwich de carne desmechada",
+          "precio": 25000
+        }
+      ]
+    },
+    {
+      "nombre": "Ensaladas",
+      "productos": [
+        {
+          "nombre": "Ensalada ATA",
+          "precio": 24900
+        },
+        {
+          "nombre": "Ensalada César",
+          "precio": 28500
+        }
+      ]
+    },
+    {
+      "nombre": "Cortes asados",
+      "productos": [
+        {
+          "nombre": "NY Steak",
+          "precio": 65000
+        },
+        {
+          "nombre": "Punta de anca",
+          "precio": 60000
+        },
+        {
+          "nombre": "Filete de pollo",
+          "precio": 45000
+        }
+      ],
+      "notas": [
+        "Término medio",
+        "Tres cuartos",
+        "Bien asado",
+        "Sin papas",
+        "Sin ensalada",
+        "Salsa aparte"
+      ]
+    },
+    {
+      "nombre": "Menú kids",
+      "productos": [
+        {
+          "nombre": "Tender de pollo",
+          "precio": 18000
+        },
+        {
+          "nombre": "Hot dog kids",
+          "precio": 15000
+        },
+        {
+          "nombre": "Burger kids",
+          "precio": 15000
+        }
+      ]
+    },
+    {
+      "nombre": "Adiciones",
+      "productos": [
+        {
+          "nombre": "Adición queso x2",
+          "precio": 5000
+        },
+        {
+          "nombre": "Adición pepinillos x5",
+          "precio": 4000
+        },
+        {
+          "nombre": "Adición vegetales",
+          "precio": 4000
+        },
+        {
+          "nombre": "Adición carne",
+          "precio": 9000
+        },
+        {
+          "nombre": "Adición pollo apanado",
+          "precio": 8000
+        },
+        {
+          "nombre": "Adición tocineta asada x2",
+          "precio": 5000
+        },
+        {
+          "nombre": "Adición tocineta caramelizada",
+          "precio": 6000
+        },
+        {
+          "nombre": "Adición aros de cebolla x4",
+          "precio": 5000
+        },
+        {
+          "nombre": "Michelado",
+          "precio": 3000
+        }
+      ]
+    },
+    {
+      "nombre": "Postres",
+      "productos": [
+        {
+          "nombre": "Volcán de chocolate",
+          "precio": 12000
+        },
+        {
+          "nombre": "Cheesecake",
+          "precio": 10000
+        },
+        {
+          "nombre": "Brownie con helado",
+          "precio": 10000
+        }
+      ]
+    },
+    {
+      "nombre": "Bebidas",
+      "productos": [
+        {
+          "nombre": "Jugo natural en agua",
+          "precio": 9000
+        },
+        {
+          "nombre": "Jugo natural en leche",
+          "precio": 10000
+        },
+        {
+          "nombre": "Gaseosa",
+          "precio": 5000
+        },
+        {
+          "nombre": "Cerveza nacional",
+          "precio": 5000
+        },
+        {
+          "nombre": "Cerveza importada",
+          "precio": 8000
+        },
+        {
+          "nombre": "Limonada natural",
+          "precio": 8000
+        },
+        {
+          "nombre": "Limonada ATA Fresh",
+          "precio": 12000
+        },
+        {
+          "nombre": "Limonada tropical",
+          "precio": 12000
+        },
+        {
+          "nombre": "Limonada de sandía y lychee",
+          "precio": 11000
+        },
+        {
+          "nombre": "Limonada cerezada",
+          "precio": 10000
+        },
+        {
+          "nombre": "Limonada de coco",
+          "precio": 10000
+        },
+        {
+          "nombre": "Soda refrescante",
+          "precio": 10000
+        },
+        {
+          "nombre": "Malteada",
+          "precio": 14900
+        }
+      ],
+      "notas": [
+        "Lulo",
+        "Mango",
+        "Maracuyá",
+        "Fresa",
+        "Sin hielo",
+        "Poco hielo",
+        "Sin azúcar",
+        "Frutos rojos",
+        "Sandía",
+        "Frutos amarillos",
+        "Oreo",
+        "Café"
+      ]
+    },
+    {
+      "nombre": "Cócteles",
+      "productos": [
+        {
+          "nombre": "ATA Mojito",
+          "precio": 18800
+        },
+        {
+          "nombre": "Margarita Tamarindo",
+          "precio": 19800
+        },
+        {
+          "nombre": "Caipiroska frutos rojos",
+          "precio": 19800
+        },
+        {
+          "nombre": "Lychee Spritz",
+          "precio": 19800
+        },
+        {
+          "nombre": "Berry Dreams (sin licor)",
+          "precio": 12000
+        },
+        {
+          "nombre": "Green Fresh (sin licor)",
+          "precio": 9800
+        },
+        {
+          "nombre": "Coco Paradise (sin licor)",
+          "precio": 11800
+        }
+      ],
+      "notas": [
+        "Sin hielo",
+        "Poco hielo",
+        "Sin sal en el borde"
+      ]
+    },
+    {
+      "nombre": "ATA Coffee",
+      "productos": [
+        {
+          "nombre": "Café espresso",
+          "precio": 5000
+        },
+        {
+          "nombre": "Café americano",
+          "precio": 5000
+        },
+        {
+          "nombre": "Cappuccino",
+          "precio": 7900
+        },
+        {
+          "nombre": "Mocaccino",
+          "precio": 7900
+        },
+        {
+          "nombre": "Café bombón",
+          "precio": 9000
+        },
+        {
+          "nombre": "Chocolate",
+          "precio": 8000
+        },
+        {
+          "nombre": "Té chai caliente",
+          "precio": 9000
+        },
+        {
+          "nombre": "Milo caliente",
+          "precio": 8000
+        },
+        {
+          "nombre": "Frappuccino",
+          "precio": 12000
+        },
+        {
+          "nombre": "Iced latte",
+          "precio": 8000
+        },
+        {
+          "nombre": "Té chai frío",
+          "precio": 11000
+        },
+        {
+          "nombre": "Milo frío",
+          "precio": 10000
+        }
+      ],
+      "notas": [
+        "Deslactosado",
+        "Sin azúcar",
+        "Extra caliente",
+        "Para llevar"
+      ]
+    }
+  ],
+  "notasGenerales": [
+    "Sin cebolla",
+    "Sin tomate",
+    "Sin salsas",
+    "Salsas aparte",
+    "Sin picante",
+    "Para llevar"
+  ]
+}

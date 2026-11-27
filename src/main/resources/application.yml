@@ -1,0 +1,35 @@
+server:
+  port: ${PORT:8080}
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: pedidos-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/pedidos}
+    username: ${DB_USUARIO:postgres}
+    password: ${DB_CLAVE:root}
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  jackson:
+    default-property-inclusion: non_null
+    time-zone: America/Bogota
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+app:
+  # Mínimo 32 caracteres. En producción: variable de entorno, nunca en el repositorio.
+  jwt-secreto: ${JWT_SECRETO:cambie-este-secreto-de-desarrollo-por-uno-largo-123}
+  jwt-horas-empleado: 16
+  jwt-horas-admin: 12
+  cors: ${CORS_ORIGENES:http://localhost:4200}
+  # Si no existe ningún dueño de plataforma, se crea con estos datos al arrancar.
+  plataforma-nombre: ${PLATAFORMA_NOMBRE:Oscar}
+  plataforma-correo: ${PLATAFORMA_CORREO:oscarmayor0211@gmail.com}
+  plataforma-clave: ${PLATAFORMA_CLAVE:@Anamilena0211}
